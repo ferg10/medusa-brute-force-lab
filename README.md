@@ -137,7 +137,7 @@ A credencial `msfadmin:msfadmin` também é válida via SMB, com acesso ao compa
 | Serviço | Técnica | Credencial encontrada | Confirmado manualmente? |
 |---|---|---|---|
 | FTP | Força bruta (5 users × 5 senhas) | `msfadmin:msfadmin` | ✅ Sim (login via `ftp`) |
-HTTP/DVWA	Automação de formulário	admin:password (demais contas reportadas foram falsos positivos)	✅ Sim (login manual no formulário)
+| HTTP/DVWA | Automação de formulário | `admin:password` (demais contas reportadas foram falsos positivos) | ✅ Sim (login manual no formulário) |
 | SMB | Enumeração (NULL session) + password spraying | `msfadmin:msfadmin` (acesso a `ADMIN$`) | ✅ Sim (retorno do próprio Medusa) |
 
 ## Recomendações de mitigação
